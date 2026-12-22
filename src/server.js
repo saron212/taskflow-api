@@ -1,26 +1,26 @@
-
 import http from 'node:http';
 
 const server = http.createServer((req, res) => {
     if (req.method === 'GET' && req.url === '/') {
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({
-            message: 'Welcome to TaskFlow API'
+            message: 'Welcome to TaskFlow API',
+            status: 'running'
         }));
     }
 
     else if (req.method === 'GET' && req.url === '/health') {
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({
-            status: 'OK',
-            message: 'Server is running'
+            status: 'ok'
         }));
     }
 
     else {
         res.writeHead(404, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({
-            error: 'Route not found'
+            error: 'Not found',
+            message: `Cannot ${req.method} ${req.url}. Try GET / or GET /health.`
         }));
     }
 });

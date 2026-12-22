@@ -3,11 +3,12 @@
   "name": "taskflow-api",
   "version": "1.0.0",
   "description": "A raw HTTP API built with Node.js",
-  "main": "server.js",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
-    "test-api": "node fetch.js"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test-api": "node fetch.js",
+    "fetch-todos": "node week1/labs/fetch-todos.js"
   },
   "repository": {
     "type": "git",
