@@ -1,0 +1,21 @@
+
+{
+  "name": "taskflow-api",
+  "version": "1.0.0",
+  "description": "A raw HTTP API built with Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test-api": "node fetch.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saron212/taskflow-api.git"
+  },
+  "keywords": [],
+  "author": "Saron Anbesaw",
+  "license": "ISC",
+  "type": "module"
+}
+
